@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-100 text-slate-600 font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-slate-950 font-semibold;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white p-6 rounded-xl border border-slate-200 shadow-sm;
+  }
+}

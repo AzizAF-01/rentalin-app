@@ -1,0 +1,32 @@
+{
+  "reservations": {
+    "value": 316,
+    "change": "+12%",
+    "trend": "up"
+  },
+  "revenue": {
+    "value": "Rp48.500.000",
+    "change": "+8.3%",
+    "trend": "up"
+  },
+  "activeUsers": {
+    "value": 94,
+    "change": "-2%",
+    "trend": "down"
+  },
+  "churnRate": {
+    "value": "6.4%",
+    "change": "+1.1%",
+    "trend": "down"
+  },
+  "itemsOrdered": {
+    "value": 0,
+    "change": "0%",
+    "trend": "neutral"
+  },
+  "due": {
+    "value": "Rp0,00",
+    "change": "0%",
+    "trend": "neutral"
+  }
+}

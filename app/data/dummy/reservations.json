@@ -1,0 +1,20 @@
+[
+  {
+    "id": "RES-001",
+    "userId": "USR-001",
+    "itemName": "Kamera Sony A7IV",
+    "startDate": "2025-07-01",
+    "endDate": "2025-07-05",
+    "status": "Active",
+    "totalPrice": "Rp1.200.000"
+  },
+  {
+    "id": "RES-002",
+    "userId": "USR-003",
+    "itemName": "Drone DJI Mini 4 Pro",
+    "startDate": "2025-06-28",
+    "endDate": "2025-07-02",
+    "status": "Completed",
+    "totalPrice": "Rp800.000"
+  }
+]
